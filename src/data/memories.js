@@ -1,5 +1,5 @@
 export default [
-  { date: 'YYYY-MM-DD', title: 'First meeting', text: 'Write this memory in your own words.' },
-  { date: 'YYYY-MM-DD', title: 'First date', text: 'Write this memory in your own words.' },
-  { date: 'YYYY-MM-DD', title: 'A recent memory', text: 'Write this memory in your own words.' }
+  { date: '2026-12-05', title: 'First meeting', text: 'I was actually very nervous meeting your for the first time. People told me to be careful because it is good to be careful na raw than being careless. Nonetheless, I did not regret a single thing meeting you first time. Your hug says it all. The longing, the "FINALLY" moments, I felt them.' },
+  { date: '2026-12-06', title: 'First date', text: 'I apologize in again bubba for not making our first date not really wonderful. I know want it to be planned, but nothing goes as planned talaga sometimes but I honestly enjoyed our first date. Ayun nga lang, it sometimes linger in my brain that I still lack something in planning a good date with' },
+  { date: '2026-12-13', title: 'A recent memory', text: 'You were the one. I knew it from the start. You always give me courage, you always give me the strength that I need to face the crowd. Paano nalang kung wala ka bubba? I would probably not enjoy my life as much as I enjoy my life right now working my ass out, and being with you all the time. I love youuuuuuu <33333' }
 ]

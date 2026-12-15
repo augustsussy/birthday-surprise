@@ -20,7 +20,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}button
 .hero{display:grid;grid-template-columns:1fr 1fr;min-height:70vh}.hero-l,.hero-r{padding:3rem 2rem;display:flex;flex-direction:column;justify-content:center}
 .hero-l h1{font-size:clamp(2.6rem,6vw,4.8rem);margin:.4rem 0}.hero-r{align-items:center}
 .polaroid{background:var(--w);padding:14px 14px 8px;box-shadow:0 8px 24px rgba(0,0,0,.25);transform:rotate(-2deg);max-width:340px;width:100%;color:var(--g);text-align:center}
-.polaroid img,.ph{width:100%;object-fit:cover;display:block}
+.polaroid img,.photo,.ph{width:100%;object-fit:cover;display:block}
 .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;background:var(--c);color:var(--m);border:2px dashed var(--m);font-size:.85rem;min-height:120px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;padding:2rem}.pcard{padding:1.6rem;border-radius:4px;text-align:left;transition:transform .25s}.pcard:hover{transform:translateY(-4px) rotate(-.5deg)}.pcard h2{margin:0 0 .4rem;font-size:1.6rem}
 .wrap{max-width:1000px;margin:auto;padding:2.5rem 1.2rem}.wrap h1{font-size:clamp(2.2rem,5vw,3.4rem);color:var(--g)}
